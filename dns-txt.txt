@@ -1,0 +1,20 @@
+
+; <<>> DiG 9.20.29-1-Debian <<>> TXT medirozahospital.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 1023
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;medirozahospital.com.		IN	TXT
+
+;; ANSWER SECTION:
+medirozahospital.com.	14400	IN	TXT	"v=spf1 +a +mx +ip4:199.188.201.7 +ip4:199.188.201.38 include:spf.web-hosting.com ~all"
+
+;; Query time: 364 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Nov 25 11:07:23 WAT 2026
+;; MSG SIZE  rcvd: 147
+

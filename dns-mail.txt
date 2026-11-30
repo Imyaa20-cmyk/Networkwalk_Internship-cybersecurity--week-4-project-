@@ -1,0 +1,38 @@
+
+; <<>> DiG 9.20.29-1-Debian <<>> NX medirozahospital.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 45041
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;NX.				IN	A
+
+;; AUTHORITY SECTION:
+.			86382	IN	SOA	a.root-servers.net. nstld.verisign-grs.com. 2026112500 1800 900 604800 86400
+
+;; Query time: 268 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Nov 25 11:07:53 WAT 2026
+;; MSG SIZE  rcvd: 106
+
+;; communications error to 8.8.8.8#53: timed out
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 12752
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;medirozahospital.com.		IN	A
+
+;; ANSWER SECTION:
+medirozahospital.com.	9149	IN	A	199.188.201.16
+
+;; Query time: 264 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Nov 25 11:07:58 WAT 2026
+;; MSG SIZE  rcvd: 65
+
